@@ -298,5 +298,20 @@
   "rule_state": "below",
   "tracker": "newhedge",
   "source": "Newhedge free Latest Power Law snapshot"
+ },
+ {
+  "observation_date": "2026-12-14",
+  "week_ending": "2026-12-13",
+  "btc_close_usd": "47560.17",
+  "power_law_floor_usd": "67034.44",
+  "power_law_trendline_usd": "159605.81",
+  "cushion_usd": "-19474.27",
+  "cushion_pct": "-29.05",
+  "price_vs_trendline_pct": "-70.20",
+  "floor_drift_usd_per_day": "59.38",
+  "catch_if_flat_estimate": "",
+  "rule_state": "below",
+  "tracker": "newhedge",
+  "source": "Newhedge free Latest Power Law snapshot"
  }
 ]
