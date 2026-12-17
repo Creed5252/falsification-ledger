@@ -16,7 +16,7 @@
   "source_type": "first_person_primary",
   "primary_source_url": "https://x.com/100trillionUSD/status/1407634975051157506",
   "peer_reviewed": "no",
-  "notes": "Walk-back published 2021-12-18, six days before his own deadline. Pledge was exemplary; the honoring was not. Only clean pre-committed falsification pledge located in the entire field."
+  "notes": "Walk-back published 2021-12-18, thirteen days before his own deadline. Pledge was exemplary; the honoring was not. Only clean pre-committed falsification pledge located in the entire field."
  },
  {
   "entry_id": "PL-002",
@@ -116,7 +116,7 @@
  {
   "entry_id": "PL-007",
   "entry_type": "pledge",
-  "status": "pending",
+  "status": "triggered_then_honored",
   "model_family": "power_law",
   "claimant": "The Model Room (Modern Wealth Model)",
   "claimant_handle": "",
@@ -124,13 +124,13 @@
   "threshold": "2_consecutive_weekly_closes_below_named_floor",
   "threshold_units": "weekly_closes",
   "stated_date": "2026-08-02",
-  "resolution_date": "",
-  "resolution_basis": "Newhedge power law floor, genesis-block origin, exponent ~5.8",
-  "outcome": "not_triggered",
+  "resolution_date": "2026-11-22",
+  "resolution_basis": "Weekly closes below the Newhedge floor: 15 Nov 2026 $65,309.08 vs $65,384.50; 22 Nov 2026 $61,164.62 vs $65,793.80",
+  "outcome": "triggered",
   "source_type": "first_person_primary",
   "primary_source_url": "https://modernwealthmodel.com/how-to-read-a-bitcoin-price-model/",
   "peer_reviewed": "no",
-  "notes": "Self-entry. Pre-commits that a break of that rail is the falsification of a parameterization, not of the power law, because it does not meet F1. Published before the outcome was known."
+  "notes": "Self-entry. Pre-commits that a break of that rail is the falsification of a parameterization, not of the power law, because it does not meet F1. Published before the outcome was known. Triggered at the 22 Nov 2026 weekly close (second consecutive close below the named floor) and reported as committed on 23 Nov 2026 as the falsification of the Newhedge parameterization, not of the power law; F1 not met. Self-graded: weigh accordingly."
  },
  {
   "entry_id": "FC-001",
@@ -207,6 +207,44 @@
   "primary_source_url": "https://x.com/TimmerFidelity/status/2009641313378136363",
   "peer_reviewed": "no",
   "notes": "A conditional, not a target, and graded as one. CORRECTION OF PUBLIC RECORD: CryptoSlate and Cointelegraph both reported $65k as the power-law line. He said $65k is the previous high and $45k is the power-law trendline."
+ },
+ {
+  "entry_id": "FC-005",
+  "entry_type": "forecast",
+  "status": "hit",
+  "model_family": "stock_to_flow",
+  "claimant": "PlanB",
+  "claimant_handle": "@100trillionUSD",
+  "claim_summary": "Predicted market value after the May 2020 halving of $1trn, a bitcoin price of $55,000; expected to be known in 2020 or 2021",
+  "threshold": "55000",
+  "threshold_units": "USD",
+  "stated_date": "2019-03-22",
+  "resolution_date": "2021-02-19",
+  "resolution_basis": "First UTC day trading above $55,000: 19 Feb 2021, high $56,370.05 Coinbase / $56,399.99 Bitstamp, Bitstamp close $55,988.58",
+  "outcome": "hit",
+  "source_type": "first_person_primary",
+  "primary_source_url": "https://medium.com/@100trillionUSD/modeling-bitcoins-value-with-scarcity-91fa0fc03e25",
+  "peer_reviewed": "no",
+  "notes": "Added 2026-12-17. Omitted when the ledger opened; recorded so the ledger carries the model's hit as well as its misses."
+ },
+ {
+  "entry_id": "FC-006",
+  "entry_type": "forecast",
+  "status": "missed",
+  "model_family": "stock_to_flow",
+  "claimant": "PlanB",
+  "claimant_handle": "@100trillionUSD",
+  "claim_summary": "S2FX: a BTC price of $288K given 19M BTC in 2020-2024",
+  "threshold": "288000",
+  "threshold_units": "USD",
+  "stated_date": "2020-04-27",
+  "resolution_date": "2024-04-19",
+  "resolution_basis": "Highest daily high 11 May 2020 to 19 Apr 2024: $73,835.57 Coinbase / $73,794.00 Bitstamp, 14 Mar 2024",
+  "outcome": "missed_by_74.4_percent_at_period_high",
+  "source_type": "first_person_primary",
+  "primary_source_url": "https://medium.com/@100trillionUSD/bitcoin-stock-to-flow-cross-asset-model-50d260feed12",
+  "peer_reviewed": "no",
+  "notes": "Added 2026-12-17. Graded on the most generous reading: the single highest print in the halving period. Author caveat in the source: a first step not yet replicated or reviewed by others."
  },
  {
   "entry_id": "UV-001",
